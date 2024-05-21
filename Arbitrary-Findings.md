@@ -28,6 +28,10 @@ Oberon::Platform and Oberon::Emitter are part of the frontend and receive a refe
 
 It is possible to generate platform agnostic IR code by using the intsize, intalign, fltsize, fltalign, ptrsize, ptralign, funsize, funalign, retsize, retalign, lnksize, and stackdisp constants together with assembler expressions. [[source]](https://ecs.openbrace.org/manual/manualse113.html#x142-78400023.3.4) 
 
+### Performance of the generated machine code
+
+The Eigen Compiler Suite does not (yet) include optimizers. But the generated code is still significantly faster than unoptimized GCC or than TCC. The Hennessy benchmark suite is about factor 2.5 slower than the same code optimized with GCC 4.8. [[source]](https://software.openbrace.org/projects/ecs/activity?from=2024-03-28)
+
 ### Eigen Oberon Compiler
 
 The Eigen Compiler Suite includes an Oberon compiler, which claims to be compatible with Oberon-2. 
