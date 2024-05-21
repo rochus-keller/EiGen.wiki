@@ -1,0 +1,1 @@
+Various facts that have emerged in the course of my familiarization with ECS are compiled here.
