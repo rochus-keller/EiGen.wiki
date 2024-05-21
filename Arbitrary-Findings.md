@@ -35,6 +35,6 @@ The Eigen Compiler Suite includes an Oberon compiler, which claims to be compati
 There are a few things to note though:
 
 * There is (currently) no garbage collector; records and arrays allocated with NEW() have to be explicitly disposed with DISPOSE().
-* The compiler implements an extended/modified version of Oberon-2; there are e.g. unsigned integer types, and typechecks are stricter than in the original Oberon compilers. Existing Oberon code is therefore not expected to compile and run without significant changes.
+* The compiler implements an extended/modified version of Oberon-2; there are e.g. unsigned integer types, and typechecks are stricter than in the original Oberon compilers. Existing Oberon code is therefore not expected to compile and run without significant changes. [[source]](https://software.openbrace.org/boards/16/topics/133)
 
 
