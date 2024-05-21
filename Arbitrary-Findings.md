@@ -28,6 +28,13 @@ Oberon::Platform and Oberon::Emitter are part of the frontend and receive a refe
 
 It is possible to generate platform agnostic IR code by using the intsize, intalign, fltsize, fltalign, ptrsize, ptralign, funsize, funalign, retsize, retalign, lnksize, and stackdisp constants together with assembler expressions. [[source]](https://ecs.openbrace.org/manual/manualse113.html#x142-78400023.3.4) 
 
+### Eigen Oberon Compiler
 
+The Eigen Compiler Suite includes an Oberon compiler, which claims to be compatible with Oberon-2. 
+
+There are a few things to note though:
+
+* There is (currently) no garbage collector; records and arrays allocated with NEW() have to be explicitly disposed with DISPOSE().
+* The compiler implements an extended/modified version of Oberon-2; there are e.g. unsigned integer types, and typechecks are stricter than in the original Oberon compilers. Existing Oberon code is therefore not expected to compile and run without significant changes.
 
 
